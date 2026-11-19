@@ -125,6 +125,8 @@ The [NYC wastewater treatment system](https://www.nyc.gov/site/dep/water/wastewa
 
 Wastewater viral load data are normalized by multiplying viral load (in copies per liter) by the average daily flow (transformed to liters per day) and dividing by the approximate population served. Values shown reflect the citywide weekly average of the normalized copies (with missing values excluded). Values below the limit of detection indicate very low or no concentration of viral copies in wastewater and are reflected as <LOD in the data tables. 
 
+SARS-CoV-2 variants are identified in wastewater through whole genome sequencing. Variant lineage proportions are calculated by dividing the total number of sequences identified per lineage for each sample by the total number of sequences identified in the sample. Variant lineages that make up less than 10% for each week in the time period shown are grouped as 'Other'.
+
 Data in these tables are only presented at the community level, and contributions to wastewater may not include all residents or be limited to residents within a sewershed. Some buildings, such as hospitals, universities, homes with septic tanks, or corrections facilities are not connected to community wastewater systems. Sources that regularly feed into wastewater can include human, animal, or industrial waste. 
 
 While this data can provide some information on how much a virus is circulating in our community, it may not include or represent all NYC residents infected with a specific pathogen or those who feel sick or seek medical care. 
